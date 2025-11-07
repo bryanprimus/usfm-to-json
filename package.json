@@ -1,6 +1,6 @@
 {
 	"name": "usfm-to-json",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "convert usfm text to friendly json format",
 	"homepage": "https://github.com/bryanprimus/usfm-to-json#readme",
 	"bugs": {
